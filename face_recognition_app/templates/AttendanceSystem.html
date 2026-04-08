@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance System</title>
+    <!-- Correct way to link CSS -->
+    <link rel="stylesheet" type="text/css" href="{{url_for('static',filename='css/AttendanceSystem.css')}}">
+    <!-- Correct way to link JavaScript -->
+    <script src="{{ url_for('static', filename='js/AttendanceSystem.js') }}" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        /* Additional styles for recognition results */
+        #recognizedStudentsList {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        #recognizedStudentsList li {
+            padding: 8px;
+            margin-bottom: 5px;
+            border-left: 4px solid #4CAF50;
+            background-color: #f9f9f9;
+        }
+
+        .status-present {
+            color: #4CAF50;
+            font-weight: bold;
+        }
+
+        .status-absent {
+            color: #f44336;
+            font-weight: bold;
+        }
+
+        .progress-bar {
+            width: 100%;
+            background-color: #f3f3f3;
+            border-radius: 13px;
+            padding: 3px;
+            margin-top: 10px;
+        }
+
+        .progress-fill {
+            height: 20px;
+            background-color: #4CAF50;
+            border-radius: 10px;
+            animation: progress-animation 2s infinite;
+        }
+
+        @keyframes progress-animation {
+            0% {
+                width: 10%;
+            }
+
+            50% {
+                width: 90%;
+            }
+
+            100% {
+                width: 10%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="profile">
+            <span id="teacher-name">{{ teacher_name }}</span>
+        </div>
+        <ul>
+            <li><a href="{{ url_for('home') }}"><i class="fas fa-home"></i>Home</a></li>
+            <li><i class="fas fa-user-check"></i>Attendance</li>
+            <li><a href="{{ url_for('setting') }}"><i class="fas fa-cog"></i>Settings</a></li>
+            <li><a href="{{ url_for('logout') }}"><i class="fas fa-sign-out-alt"></i>Logout</a></li>
+        </ul>
+    </div>
+    <!-- Main Content -->
+    <div class="main-content">
+        <h1>Attendance System</h1>
+        <p>Select how you want to mark attendance:</p>
+        <div class="options-container">
+            <div class="option-box" id="manualAttendance">
+                <h2>Manual Attendance</h2>
+                <button onclick="showManualAttendance()">Take Attendance</button>
+            </div>
+            <div class="option-box" id="faceRecognition">
+                <h2>Face Recognition</h2>
+                <button onclick="showFaceRecognition()">Start Recognition</button>
+            </div>
+        </div>
+
+        <!-- Manual Attendance Section -->
+        <div id="manualAttendanceSection" class="hidden">
+            <h2>Manual Attendance</h2>
+            <button id="addManualUserBtn">Add New User</button>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Enrollment No</th>
+                        <th>Full Name</th>
+                        <th>Present</th>
+                        <th>Absent</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="attendanceTable">
+                    <!-- Rows will be added dynamically -->
+                </tbody>
+            </table>
+            <button id="saveAttendanceBtn">Save Attendance</button>
+        </div>
+
+        <!-- Face Recognition Section -->
+        <div id="faceRecognitionSection" class="hidden">
+            <h2>Face Recognition</h2>
+            <div class="recognition-controls">
+                <button id="addUserBtn">Add New User</button>
+                <button id="markAttendanceBtn">Start Face Recognition</button>
+            </div>
+
+            <!-- Processing indicator -->
+            <div id="recognitionStatus" class="hidden">
+                <h3>Recognition in Progress</h3>
+                <p>Please look at the camera. Processing may take a moment.</p>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+            </div>
+
+            <!-- Add this inside the face recognition section -->
+            <div id="loadingSpinner" class="hidden">
+                <p>Processing... Please wait</p>
+            </div>
+
+            <div id="attendanceList" class="hidden">
+                <h3>Today's Attendance</h3>
+                <!-- Attendance table will be inserted here dynamically -->
+            </div>
+
+            <!-- Results display -->
+            <div id="recognitionResult" class="hidden">
+                <h3>Recognition Results</h3>
+                <div class="card">
+                    <h4>Students Recognized Today</h4>
+                    <ul id="recognizedStudentsList">
+                        <!-- List will be populated dynamically -->
+                    </ul>
+                </div>
+                <button onclick="loadRecognizedStudents()" class="refresh-btn">
+                    <i class="fas fa-sync-alt"></i> Refresh Results
+                </button>
+            </div>
+            <div id="errorMessage" class="hidden"></div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+2025-04-09 19:39:34,589 - INFO - package: mysql.connector.plugins
+2025-04-09 19:39:34,590 - INFO - plugin_name: caching_sha2_password
+2025-04-09 19:39:34,590 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-04-09 19:39:35,057 - INFO - Database connection pool created successfully
+2025-04-09 19:39:35,075 - INFO - Admin user already exists
+2025-04-09 19:39:35,135 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.122.88:5000
+2025-04-09 19:39:35,135 - INFO - [33mPress CTRL+C to quit[0m
+2025-04-09 19:39:35,135 - INFO -  * Restarting with stat
+2025-04-09 19:39:35,989 - INFO - package: mysql.connector.plugins
+2025-04-09 19:39:35,989 - INFO - plugin_name: caching_sha2_password
+2025-04-09 19:39:35,989 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-04-09 19:39:36,459 - INFO - Database connection pool created successfully
+2025-04-09 19:39:36,469 - INFO - Admin user already exists
+2025-04-09 19:39:36,488 - WARNING -  * Debugger is active!
+2025-04-09 19:39:36,488 - INFO -  * Debugger PIN: 189-971-300
+2025-04-09 19:39:50,654 - INFO - 127.0.0.1 - - [09/Apr/2025 19:39:50] "GET / HTTP/1.1" 200 -
+2025-04-09 19:39:50,848 - INFO - 127.0.0.1 - - [09/Apr/2025 19:39:50] "[35m[1mGET /styles.css HTTP/1.1[0m" 500 -
+2025-04-09 19:39:50,863 - INFO - 127.0.0.1 - - [09/Apr/2025 19:39:50] "[36mGET /static/bg-login.png HTTP/1.1[0m" 304 -
+2025-04-09 19:39:56,623 - INFO - 127.0.0.1 - - [09/Apr/2025 19:39:56] "POST /login HTTP/1.1" 200 -
+2025-04-09 19:39:57,995 - INFO - 127.0.0.1 - - [09/Apr/2025 19:39:57] "GET /home HTTP/1.1" 200 -
+2025-04-09 19:39:58,038 - INFO - 127.0.0.1 - - [09/Apr/2025 19:39:58] "[36mGET /static/css/Home.css HTTP/1.1[0m" 304 -
+2025-04-09 19:39:58,042 - INFO - 127.0.0.1 - - [09/Apr/2025 19:39:58] "[36mGET /static/js/Home.js HTTP/1.1[0m" 304 -
+2025-04-09 19:40:01,872 - INFO - 127.0.0.1 - - [09/Apr/2025 19:40:01] "GET /attendancesystem HTTP/1.1" 200 -
+2025-04-09 19:40:01,917 - INFO - 127.0.0.1 - - [09/Apr/2025 19:40:01] "[36mGET /static/css/AttendanceSystem.css HTTP/1.1[0m" 304 -
+2025-04-09 19:40:01,919 - INFO - 127.0.0.1 - - [09/Apr/2025 19:40:01] "[36mGET /static/js/AttendanceSystem.js HTTP/1.1[0m" 304 -
+2025-04-09 19:40:01,977 - INFO - 127.0.0.1 - - [09/Apr/2025 19:40:01] "GET /get_students HTTP/1.1" 200 -
+2025-04-09 19:40:09,063 - INFO - 127.0.0.1 - - [09/Apr/2025 19:40:09] "POST /add_new_user HTTP/1.1" 200 -
+2025-04-09 19:42:16,414 - INFO - 127.0.0.1 - - [09/Apr/2025 19:42:16] "GET /get_students HTTP/1.1" 200 -
+2025-04-09 19:42:19,092 - INFO - 127.0.0.1 - - [09/Apr/2025 19:42:19] "GET /get_students HTTP/1.1" 200 -
+2025-04-09 19:42:21,282 - INFO - 127.0.0.1 - - [09/Apr/2025 19:42:21] "GET /setting HTTP/1.1" 200 -
+2025-04-09 19:42:21,322 - INFO - 127.0.0.1 - - [09/Apr/2025 19:42:21] "[36mGET /static/css/Setting.css HTTP/1.1[0m" 304 -
+2025-04-09 19:42:21,327 - INFO - 127.0.0.1 - - [09/Apr/2025 19:42:21] "[36mGET /static/js/Setting.js HTTP/1.1[0m" 304 -
+2025-04-09 19:42:22,773 - INFO - 127.0.0.1 - - [09/Apr/2025 19:42:22] "GET /home HTTP/1.1" 200 -
+2025-04-09 19:42:22,832 - INFO - 127.0.0.1 - - [09/Apr/2025 19:42:22] "[36mGET /static/css/Home.css HTTP/1.1[0m" 304 -
+2025-04-09 19:42:22,834 - INFO - 127.0.0.1 - - [09/Apr/2025 19:42:22] "[36mGET /static/js/Home.js HTTP/1.1[0m" 304 -
+2025-04-09 19:42:24,200 - INFO - 127.0.0.1 - - [09/Apr/2025 19:42:24] "GET /attendancesystem HTTP/1.1" 200 -
+2025-04-09 19:42:24,229 - INFO - 127.0.0.1 - - [09/Apr/2025 19:42:24] "[36mGET /static/css/AttendanceSystem.css HTTP/1.1[0m" 304 -
+2025-04-09 19:42:24,239 - INFO - 127.0.0.1 - - [09/Apr/2025 19:42:24] "[36mGET /static/js/AttendanceSystem.js HTTP/1.1[0m" 304 -
+2025-04-09 19:42:24,251 - INFO - 127.0.0.1 - - [09/Apr/2025 19:42:24] "GET /get_students HTTP/1.1" 200 -
+2025-04-09 19:42:30,648 - INFO -  * Detected change in 'c:\\PT Project\\face_recognition_app\\app.py', reloading
+2025-04-09 19:42:30,727 - INFO -  * Restarting with stat
+2025-04-09 19:47:41,546 - INFO -  * Restarting with stat
+2025-04-09 19:53:34,796 - INFO -  * Restarting with stat
+2025-04-09 20:06:08,413 - INFO -  * Restarting with stat
+2025-04-09 20:08:59,528 - INFO -  * Restarting with stat
+2025-04-09 20:12:22,451 - INFO -  * Restarting with stat
+2025-04-09 20:12:59,606 - INFO -  * Restarting with stat
+2025-04-09 20:13:15,620 - INFO -  * Restarting with stat
+2025-04-09 20:13:33,770 - INFO -  * Restarting with stat
+2025-04-09 20:13:52,078 - INFO -  * Restarting with stat
+2025-04-09 20:14:06,997 - INFO -  * Restarting with stat
+2025-04-09 20:14:27,351 - INFO -  * Restarting with stat
+2025-04-09 20:15:54,133 - INFO -  * Restarting with stat
+2025-04-09 20:16:30,784 - INFO -  * Restarting with stat
+2025-04-09 20:16:48,172 - INFO -  * Restarting with stat
+2025-04-09 20:21:38,429 - INFO -  * Restarting with stat
